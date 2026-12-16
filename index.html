@@ -4,44 +4,169 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clip Studio: turn long videos into short clips and publish them</title>
-<meta name="description" content="Clip Studio is a desktop tool that turns long videos into vertical short clips and publishes them to the creator's own TikTok and YouTube accounts.">
+<meta name="description" content="Clip Studio is a desktop app that turns long videos into vertical short clips with captions and publishes the ones you confirm to your own TikTok and YouTube accounts.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Clip Studio">
+<meta property="og:description" content="Turn long videos into short clips and publish them to your own TikTok and YouTube accounts.">
+<meta property="og:image" content="https://eyad5546.github.io/clip-studio/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="index.html"><i>✂</i> Clip Studio</a>
-  <nav><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
+  <a class="logo" href="index.html"><img src="icon.png" alt="Clip Studio icon" width="36" height="36"> Clip Studio</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="guide.html">Guide</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
 </div></header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>From one long video to <span>short clips on every channel</span></h1>
-    <p>Clip Studio is a desktop app for creators. It cuts a long video into vertical short clips with captions,
-       then lets you choose which clip goes to which of your own TikTok and YouTube accounts, and when.</p>
+<main>
+  <section class="hero wrap">
+    <img class="app-icon" src="logo-256.png" alt="Clip Studio app icon" width="96" height="96">
+    <h1>One long video in.<br><span>Short clips on every channel out.</span></h1>
+    <p>Clip Studio is a desktop app for creators. It finds the best moments in your long videos, turns them into vertical
+       clips with captions, and publishes the ones you approve to your own TikTok and YouTube accounts.</p>
+    <div class="cta">
+      <a class="btn" href="#how">See how it works</a>
+      <a class="btn ghost" href="guide.html">Read the guide</a>
+    </div>
+    <div class="shot"><img src="img/library.jpg" alt="Clip Studio library showing finished vertical clips" width="1440" height="900"></div>
+    <p class="cap">The Clip Studio library: every clip it made, ready to review and publish.</p>
   </section>
 
-  <section class="steps">
-    <div class="step"><b>🎬</b><h3>1. Add a video</h3><p>Drop a video file or paste a link. Clip Studio finds the best moments and renders vertical 9:16 clips with captions.</p></div>
-    <div class="step"><b>🗂️</b><h3>2. Review the clips</h3><p>Watch every clip, edit its title and caption, and keep only the ones you like.</p></div>
-    <div class="step"><b>📡</b><h3>3. Pick your accounts</h3><p>Choose which of your connected TikTok and YouTube accounts get each clip, now or at a time you set.</p></div>
-    <div class="step"><b>✅</b><h3>4. Confirm and publish</h3><p>Nothing is posted until you press Confirm. Clip Studio then uploads through the official TikTok and YouTube APIs.</p></div>
+  <div class="wrap">
+    <div class="strip">
+      <span>Publishes to <b>TikTok</b> and <b>YouTube Shorts</b></span>
+      <span>Uses the official <b>TikTok Content Posting API</b> and <b>YouTube Data API</b></span>
+      <span><b>Runs on your own computer</b></span>
+      <span><b>Nothing posts</b> until you confirm</span>
+    </div>
+  </div>
+
+  <section class="block wrap" id="features">
+    <p class="kicker">Features</p>
+    <h2 class="title">Everything between "I recorded a stream" and "it's posted"</h2>
+    <p class="lead">Clip Studio handles the slow parts of short-form video, while you stay in control of what gets published, where, and when.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🎯</div><h3>Finds the best moments</h3><p>Clip Studio transcribes your video on your computer and picks the moments with the biggest reactions and clearest stories.</p></div>
+      <div class="card"><div class="ic">📱</div><h3>Vertical clips with captions</h3><p>Each moment becomes a 9:16 clip at 1080×1920 with word-by-word captions, a hook title and a cover image.</p></div>
+      <div class="card"><div class="ic">👀</div><h3>Review before anything posts</h3><p>Watch every clip, edit its title and caption, and keep only the ones you like. Hide the rest with one click.</p></div>
+      <div class="card"><div class="ic">🎛️</div><h3>Full TikTok posting controls</h3><p>See which account you are posting to, choose who can view the video, allow or block comments, Duet and Stitch, and disclose branded content.</p></div>
+      <div class="card"><div class="ic">📅</div><h3>Scheduling across accounts</h3><p>Post now or pick a time. Select several clips and Clip Studio spreads them across your accounts at the spacing you choose.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>Private by design</h3><p>No servers and no user database. Your videos and sign-in tokens stay on your computer, and you can disconnect any account at any time.</p></div>
+    </div>
   </section>
 
-  <section class="box">
-    <h3 style="margin-top:0">How Clip Studio uses TikTok and YouTube</h3>
-    <ul>
-      <li>You sign in with TikTok (Login Kit) or Google yourself and can disconnect at any time.</li>
-      <li>Clip Studio only uploads videos that you select and confirm, to accounts that you connected.</li>
-      <li>Before each TikTok post you see your account name, choose the privacy setting, and confirm.</li>
-      <li>Clip Studio runs on your own computer. Your videos and sign-in tokens stay on your computer.</li>
-    </ul>
+  <section class="block wrap" id="how">
+    <p class="kicker">How it works</p>
+    <h2 class="title">Five steps, and you approve every one</h2>
+    <p class="lead">These are real screens from Clip Studio. The app's menus are in Arabic; the TikTok posting panel is in English.</p>
+
+    <div class="row">
+      <div class="txt">
+        <div class="num">1</div>
+        <h3>Connect your own accounts</h3>
+        <p>Sign in with TikTok (Login Kit) or with Google for YouTube. Clip Studio only connects accounts you sign in to yourself, shows their name and picture, and lets you disconnect them any time.</p>
+      </div>
+      <div class="shot"><img src="img/channels.jpg" alt="Channels page with a connected TikTok account and YouTube channel" loading="lazy"></div>
+    </div>
+
+    <div class="row flip">
+      <div class="txt">
+        <div class="num">2</div>
+        <h3>Add a video</h3>
+        <p>Drop a video file, paste a link to your own video, or put the file in Clip Studio's inbox folder. Clip Studio cuts it into vertical clips by itself and shows the progress.</p>
+      </div>
+      <div class="shot"><img src="img/home.jpg" alt="Clip Studio start page where you add a video" loading="lazy"></div>
+    </div>
+
+    <div class="row">
+      <div class="txt">
+        <div class="num">3</div>
+        <h3>Review a clip and pick where it goes</h3>
+        <p>Open any clip to watch it, edit the YouTube title and description and the TikTok caption, and choose which of your connected accounts should get it.</p>
+      </div>
+      <div class="shot narrow"><img src="img/posting-clip.jpg" alt="Posting panel with clip preview and account picker" loading="lazy"></div>
+    </div>
+
+    <div class="row flip">
+      <div class="txt">
+        <div class="num">4</div>
+        <h3>Set the TikTok details</h3>
+        <ul>
+          <li>Post now, or send the clip to your TikTok inbox as a draft.</li>
+          <li>Choose who can view the video. The options come from your TikTok account and nothing is pre-selected.</li>
+          <li>Allow or block comments, Duet and Stitch.</li>
+          <li>Disclose promotional or branded content, with TikTok's labels and policies shown before you post.</li>
+        </ul>
+      </div>
+      <div class="shot narrow"><img src="img/posting-tiktok.jpg" alt="TikTok posting settings: privacy, comments, Duet, Stitch and content disclosure" loading="lazy"></div>
+    </div>
+
+    <div class="row">
+      <div class="txt">
+        <div class="num">5</div>
+        <h3>Confirm, then track every upload</h3>
+        <p>A final screen lists every post, account and time. After you press Confirm, the Schedule page shows each upload as scheduled, uploading, done or failed, with a retry button and a link to the live post.</p>
+      </div>
+      <div class="shot"><img src="img/schedule.jpg" alt="Schedule page listing upcoming uploads" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <div class="box">
+      <h3>How Clip Studio uses TikTok and YouTube</h3>
+      <ul>
+        <li>You sign in with TikTok (Login Kit) or Google yourself, and can disconnect at any time.</li>
+        <li>Clip Studio uploads only the videos you select and confirm, only to accounts you connected.</li>
+        <li>Before each TikTok post you see your account name and picture, choose the privacy setting, and confirm.</li>
+        <li>Clip Studio reads only your account's name and picture. It does not read your followers, messages or analytics.</li>
+        <li>Your videos and sign-in tokens stay on your computer. See the <a href="privacy.html">Privacy Policy</a>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block wrap" id="faq">
+    <p class="kicker">FAQ</p>
+    <h2 class="title">Questions creators ask</h2>
+    <details><summary>Will Clip Studio post anything without asking me?</summary>
+      <p>No. Every post is listed on a confirmation screen first, and nothing is uploaded until you press Confirm.</p></details>
+    <details><summary>Which platforms does it support?</summary>
+      <p>TikTok (through the official Content Posting API) and YouTube Shorts (through the official YouTube Data API v3).</p></details>
+    <details><summary>Where are my videos and accounts stored?</summary>
+      <p>On your own computer. Clip Studio has no server. Sign-in tokens are kept in a settings folder in your user profile and are deleted when you disconnect an account.</p></details>
+    <details><summary>Can I post sponsored or branded clips?</summary>
+      <p>Yes. Turn on "Disclose video content" and choose "Your brand" or "Branded content". TikTok then labels the video as promotional content or a paid partnership.</p></details>
+    <details><summary>Can I send a clip to TikTok as a draft instead?</summary>
+      <p>Yes. Choose "Send as draft" and the clip arrives in your TikTok inbox, where you can edit and post it in the TikTok app.</p></details>
+    <details><summary>How do I disconnect an account?</summary>
+      <p>Open the Channels page and press Disconnect. You can also remove access from TikTok's settings (Security, then Apps and services permissions) or from your Google account's permissions page.</p></details>
+    <details><summary>What do I need to run it?</summary>
+      <p>A Windows 10 or 11 PC. A graphics card makes rendering faster but is not required.</p></details>
+    <details><summary>Does it cost anything?</summary>
+      <p>No. Clip Studio is free to use.</p></details>
+  </section>
+
+  <section class="contact wrap" id="contact">
+    <h2 class="title">Questions or feedback?</h2>
+    <p>Email us at <a href="mailto:eyadmo883@gmail.com">eyadmo883@gmail.com</a>. We usually reply within two days.</p>
   </section>
 </main>
 
 <footer><div class="wrap">
+  <a class="logo" href="index.html"><img src="icon.png" alt="Clip Studio icon" width="26" height="26"> Clip Studio</a>
   <span>© 2026 Clip Studio</span>
+  <span class="sp"></span>
+  <a href="guide.html">Guide</a>
   <a href="terms.html">Terms of Service</a>
   <a href="privacy.html">Privacy Policy</a>
+  <a href="#contact">Contact</a>
 </div></footer>
 </body>
 </html>
